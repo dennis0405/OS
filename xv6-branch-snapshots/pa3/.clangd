@@ -1,0 +1,20 @@
+CompileFlags:
+  CompilationDatabase: .
+  Compiler: /usr/bin/riscv64-linux-gnu-gcc
+  Add:
+    - --target=riscv64-linux-gnu
+---
+If:
+  PathMatch: kernel/.*\.h
+  PathExclude: kernel/types.h
+CompileFlags:
+  Add:
+    - -include
+    - kernel/types.h
+---
+If:
+  PathMatch: user/user\.h
+CompileFlags:
+  Add:
+    - -include
+    - kernel/types.h

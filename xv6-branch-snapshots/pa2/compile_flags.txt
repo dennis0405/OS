@@ -1,0 +1,11 @@
+--target=riscv64-linux-gnu
+-I.
+-DSNU
+-march=rv64gc
+-mcmodel=medany
+-ffreestanding
+-fno-common
+-nostdlib
+-fno-stack-protector
+-fno-pie
+-no-pie
